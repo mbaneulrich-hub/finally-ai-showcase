@@ -1,30 +1,55 @@
+# FinAllyAI — Your AI Financial Copilot
 
-# FinAllyAI - Your Financial Copilot 🤖💰
+**Understand your money. Build better habits. Explore financial markets.**
 
-![FinAllyAI Screenshot](https://i.postimg.cc/8cnh9c3r/Screenshot-20261126-092502-Chrome.jpg)
+FinAllyAI is an AI-powered financial companion designed with young people in Africa in mind. It brings everyday money management and accessible financial explanations together in one conversational experience.
 
-FinAllyAI is an AI-powered financial assistant designed for young people in Africa. It helps users manage their budget, track goals, and understand financial markets through a conversational interface.
+<p align="center">
+  <a href="https://finally-ai.netlify.app"><strong>🚀 Open the live demo</strong></a>
+</p>
 
-## 🚀 Live Demo
-**Try it now:** [https://finally-ai.netlify.app](https://finally-ai.netlify.app)
+![FinAllyAI application preview](https://i.postimg.cc/8cnh9c3r/Screenshot-20261126-092502-Chrome.jpg)
 
-## ✨ Features
-- **AI Chat:** Ask any financial question and get instant answers.
-- **Budget Tracker:** Manage your monthly income and expenses.
-- **Goal Setting:** Create and track your savings goals.
-- **Market Data:** Real-time crypto prices and exchange rates.
-- **Google Auth:** Secure login with Firebase.
-- **PWA:** Install it on your phone like a native app.
+## What you can do
 
-## 🛠️ Tech Stack
-- Frontend: HTML, CSS, Vanilla JS (PWA)
-- Backend: Cloudflare Workers (Relay)
-- AI: Google Gemini
-- Auth & Hosting: Firebase, Netlify
+- **AI financial chat** — ask questions and explore financial concepts through a conversational interface.
+- **Budget tracking** — organize income and expenses.
+- **Savings goals** — define objectives and follow your progress.
+- **Market information** — view cryptocurrency prices and exchange-rate information.
+- **Google sign-in** — authentication powered by Firebase.
+- **Progressive Web App** — install the experience on compatible devices.
 
-## 👨‍💻 About the Founder
-Built with passion by **Mbane Ossima Ulrich**, an 18-year-old student from Gabon.
+## Product links
 
-## 📬 Contact
-- **Email:** [Mbaneulrich@gmail.com](mailto:Mbaneulrich@gmail.com)
-- **X (Twitter):** [https://x.com/mbane_ulrich](https://x.com/mbane_ulrich)
+| Resource | Link |
+| --- | --- |
+| Live application | https://finally-ai.netlify.app |
+| Founder on X | https://x.com/mbane_ulrich |
+| Contact | Mbaneulrich@gmail.com |
+
+## Technology
+
+- **Frontend:** HTML, CSS and JavaScript
+- **AI:** Google Gemini
+- **Backend / relay:** Cloudflare Workers
+- **Authentication:** Firebase
+- **Deployment:** Netlify
+
+## Project status
+
+FinAllyAI is an early-stage product. The live demo is available for exploration, and feedback from early testers is welcome. Features and integrations may evolve as the project develops.
+
+## Founder
+
+Created by **Mbane Ossima Ulrich**, an independent student developer from Gabon, with the ambition of making useful financial technology more accessible across Africa.
+
+## Feedback and collaboration
+
+Have an idea, found an issue, or want to collaborate? Open a GitHub issue or contact:
+
+- **Email:** Mbaneulrich@gmail.com
+- **X:** https://x.com/mbane_ulrich
+
+## Important note
+
+FinAllyAI is an educational and money-management companion. Its responses are informational and should not be treated as personalized investment, legal, or tax advice.
