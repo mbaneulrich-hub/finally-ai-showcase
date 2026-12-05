@@ -45,7 +45,13 @@ Created by **Mbane Ossima Ulrich**, an independent student developer from Gabon,
 
 ## Feedback and collaboration
 
-Have an idea, found an issue, or want to collaborate? Open a GitHub issue or contact:
+FinAllyAI is welcoming its first testers. Try the live demo and share honest feedback about usability, clarity, bugs, and features that would make the product more useful.
+
+- [Read the contribution and feedback guide](CONTRIBUTING.md)
+- [Report a bug](https://github.com/mbaneulrich-hub/finally-ai-showcase/issues/new?template=bug_report.md)
+- [Suggest a feature](https://github.com/mbaneulrich-hub/finally-ai-showcase/issues/new?template=feature_request.md)
+
+Have an idea, found an issue, or want to collaborate? You can also contact:
 
 - **Email:** Mbaneulrich@gmail.com
 - **X:** https://x.com/mbane_ulrich
